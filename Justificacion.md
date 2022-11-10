@@ -1,0 +1,1 @@
+Vamos a realizar este negocio, ya que es una gran ayuda para nosotros mismos a fin de año para nuestra graduación y quedar con una pequeña base para ayudarnos, con el nuevo año que comienza. Ya sea para negocio o empezar nuestras carreras.
