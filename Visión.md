@@ -1,0 +1,1 @@
+Nuestra visión u objetivo es llegar a graduarnos y seguir con nuestro negocio, en un local brindando satisfacción y alegría a la vida de las personas. También brindándoles productos de buena calidad y esquicitos. Y que se vayan siempre con una gran sonrisa. 
