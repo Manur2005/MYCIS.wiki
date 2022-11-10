@@ -10,7 +10,11 @@ Vamos a realizar este negocio, ya que es una gran ayuda para nosotros mismos a f
 Nuestra misión como empresa consiste en satisfacer los antojos de los clientes con nuestros ricos productos y recoger fondos para facilitar la compra de todo lo necesario para nuestra graduación de cada miembro de nuestro grupo con el fin de ayudar a nuestras familias
 
 Sheila Erazo
+
 Manuela Montoya
+
 Isabel Rodriguez
+
 Yenifer Varelas
+
 Cristian Valencia
